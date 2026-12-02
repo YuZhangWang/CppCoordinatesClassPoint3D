@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/30CoordinatesClassPoint3D` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCoordinatesClassPoint3D`](https://github.com/YuZhangWang/CppCoordinatesClassPoint3D) |
-| 配套博客 | [Coordinates Class Point3 D](https://yuzhang.wang/project-cpp-coordinates-class-point3-d/) |
+| 配套博客 | [Coordinates Class Point3 D](https://yuzhang.wang/184-cpp-coordinates-class-point3-d/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ Point3D::Point3D(double X, double Y, double Z)
 
 ## 相关文章
 
-- 博客文章：[Coordinates Class Point3 D](https://yuzhang.wang/project-cpp-coordinates-class-point3-d/)
+- 博客文章：[Coordinates Class Point3 D](https://yuzhang.wang/184-cpp-coordinates-class-point3-d/)
 - GitHub 仓库：[CppCoordinatesClassPoint3D](https://github.com/YuZhangWang/CppCoordinatesClassPoint3D)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
